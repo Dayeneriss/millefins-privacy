@@ -82,7 +82,7 @@ You may also lodge a complaint with the French data protection authority, the CN
 
 ## 9. Children
 
-[TO CONFIRM: target age] Mille Fins is intended for readers aged 13 and over. We do not knowingly collect data from children under 13.
+Mille Fins is intended for readers aged 13 and over. We do not knowingly collect data from children under 13.
 
 ## 10. Changes
 

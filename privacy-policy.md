@@ -82,7 +82,7 @@ Vous pouvez aussi adresser une réclamation à la CNIL ([cnil.fr](https://www.cn
 
 ## 9. Enfants
 
-[À CONFIRMER : âge visé] Mille Fins s'adresse aux lecteurs de 13 ans et plus. Nous ne collectons pas sciemment de données concernant des enfants de moins de 13 ans.
+Mille Fins s'adresse aux lecteurs de 13 ans et plus. Nous ne collectons pas sciemment de données concernant des enfants de moins de 13 ans.
 
 ## 10. Modifications
 
