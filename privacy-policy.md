@@ -1,0 +1,97 @@
+# Politique de confidentialité — Mille Fins
+
+*Dernière mise à jour : 12 décembre 2026* · [English version](./privacy-policy-en.md)
+
+## 1. Qui sommes-nous ?
+
+Mille Fins est une application mobile d'histoires interactives illustrées, développée par Dayeneris, développeuse indépendante. Contact : dayeneriss.apps@gmail.com
+
+## 2. Données collectées
+
+### 2.1 Compte
+- **Sans compte** : à la première ouverture, un compte anonyme est créé automatiquement. Il ne contient aucune donnée personnelle identifiable ; seul cet appareil y a accès.
+- **Avec un compte** : selon le mode de connexion choisi, votre adresse e-mail (connexion par e-mail et mot de passe), ou l'adresse e-mail et le nom transmis par Google ou Apple. Avec Apple, vous pouvez masquer votre adresse.
+- Un identifiant unique de compte (UID Firebase).
+
+### 2.2 Vos histoires
+- Les histoires que vous créez : livre choisi, scènes générées, décisions que vous prenez, y compris les décisions que vous écrivez librement.
+- Les illustrations générées pour ces histoires.
+- Un compteur d'utilisation par jour, qui sert uniquement à appliquer les limites d'usage.
+
+Ces données sont enregistrées sur nos serveurs, rattachées à votre compte. Les règles de sécurité de la base réservent vos histoires à votre seul compte : aucun autre utilisateur ne peut y accéder.
+
+### 2.3 Données gardées sur votre appareil
+- Vos réglages : thème, langue, voix de lecture.
+- Une copie en cache des illustrations, pour ne pas les retélécharger.
+
+Elles sont effacées quand vous désinstallez l'application.
+
+### 2.4 Données techniques
+- **Vérification de l'application (Firebase App Check)** : à chaque appel à nos serveurs, Google Play Integrity (Android) ou Apple App Attest (iPhone) atteste que la demande vient bien de l'application authentique. Cela sert à bloquer les abus ; aucune donnée d'usage n'est transmise à cette occasion.
+- **Journaux techniques** : nos serveurs enregistrent l'identifiant de compte et l'heure des appels, pour diagnostiquer les erreurs. Ils sont effacés automatiquement au bout de 30 jours.
+
+Mille Fins ne contient **ni publicité, ni outil de mesure d'audience, ni suivi publicitaire**.
+
+## 3. Intelligence artificielle
+
+Les scènes, les illustrations et les voix sont produites par des services d'intelligence artificielle, appelés uniquement par nos serveurs :
+
+- **Anthropic (Claude)** écrit les scènes et prépare la lecture à voix haute. Il reçoit le livre choisi, le déroulé de votre histoire et vos décisions, y compris celles que vous écrivez librement.
+- **Google (Gemini)** dessine les illustrations, à partir d'une description de la scène, et produit les voix de la lecture à voix haute, à partir du texte de la scène.
+
+Ces services ne reçoivent ni votre adresse e-mail, ni votre nom. N'écrivez pas d'informations personnelles dans vos décisions libres : elles sont transmises telles quelles.
+
+Toutes les décisions, y compris les décisions libres, passent par le même cadre de contenu, appliqué sur nos serveurs : pas de contenu sexuel explicite, pas de violence gratuite.
+
+## 4. Comment nous utilisons vos données
+
+- Faire fonctionner l'application : créer et poursuivre vos histoires, les retrouver sur vos appareils.
+- Appliquer les limites d'usage et protéger le service contre les abus.
+- Nous **ne vendons pas** vos données et ne les partageons pas à des fins publicitaires.
+
+Base légale : l'exécution du service que vous demandez (article 6.1.b du RGPD), et notre intérêt légitime à protéger le service (article 6.1.f) pour la vérification de l'application et les journaux techniques.
+
+## 5. Services tiers
+
+- **Firebase et Google Cloud (Google LLC)** : authentification, base de données, stockage des illustrations, serveurs et vérification de l'application. Base de données et serveurs en Belgique (europe-west1), illustrations stockées dans l'Union européenne. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
+- **Anthropic, PBC (États-Unis)** : écriture des scènes. Voir la [politique de confidentialité d'Anthropic](https://www.anthropic.com/legal/privacy).
+- **Google Gemini (Google LLC)** : illustrations et voix. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
+- **Google et Apple** : connexion, si vous choisissez « Continuer avec Google » ou « Continuer avec Apple ».
+
+Anthropic et Google sont des sociétés américaines : les données transmises aux services d'intelligence artificielle (section 3) peuvent être traitées aux États-Unis, dans le cadre du Data Privacy Framework UE–États-Unis ou des clauses contractuelles types de la Commission européenne.
+
+## 6. Conservation des données
+
+- Vos histoires, illustrations et données de compte sont conservées tant que votre compte existe.
+- Les journaux techniques sont effacés au bout de 30 jours.
+- Les données gardées sur l'appareil sont effacées à la désinstallation.
+
+## 7. Supprimer vos données
+
+Dans l'application : **Mon compte → Supprimer mes données**. Vos histoires, leurs illustrations, vos compteurs d'utilisation et votre compte sont effacés définitivement de nos serveurs.
+
+Si vous n'avez plus l'application, écrivez-nous : voir la page [Supprimer votre compte](./delete-account.md).
+
+## 8. Vos droits (RGPD)
+
+Vous avez le droit d'accéder à vos données, de les rectifier, de les supprimer, d'en recevoir une copie, de vous opposer à leur traitement ou d'en demander la limitation.
+
+Pour exercer ces droits : dayeneriss.apps@gmail.com. Réponse sous un mois.
+
+Vous pouvez aussi adresser une réclamation à la CNIL ([cnil.fr](https://www.cnil.fr)).
+
+## 9. Enfants
+
+[À CONFIRMER : âge visé] Mille Fins s'adresse aux lecteurs de 13 ans et plus. Nous ne collectons pas sciemment de données concernant des enfants de moins de 13 ans.
+
+## 10. Modifications
+
+Cette politique peut être mise à jour. La date de dernière mise à jour est indiquée en haut de cette page.
+
+## 11. Contact
+
+Pour toute question : dayeneriss.apps@gmail.com
+
+---
+
+[Accueil](./) · [Supprimer votre compte](./delete-account.md) · [Assistance](./support.md)
