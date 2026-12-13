@@ -1,6 +1,6 @@
 # Privacy Policy — Mille Fins
 
-*Last updated: December 12, 2026* · [Version française](./privacy-policy.md)
+*Last updated: December 13, 2026* · [Version française](./privacy-policy.md)
 
 ## 1. Who we are
 
@@ -14,9 +14,10 @@ Mille Fins is a mobile app of illustrated interactive stories, developed by Daye
 - A unique account identifier (Firebase UID).
 
 ### 2.2 Your stories
-- The stories you create: the chosen book, the generated scenes, the decisions you make, including decisions you write freely.
+- The stories you create: the chosen genre, book or world, the wish or detail you write at the start, the generated scenes, the decisions you make, including those you write freely.
+- Your alter ego, if you create one: their name, appearance, a talent, a flaw and an object. A copy is kept in each story you play with them. You can edit or delete them in the app.
 - The illustrations generated for these stories.
-- A daily usage counter, used only to apply usage limits.
+- Daily usage counters (stories, scenes, illustrations, read-alouds, checked texts), used only to apply usage limits.
 
 This data is stored on our servers, linked to your account. The database security rules restrict your stories to your own account: no other user can access them.
 
@@ -36,12 +37,16 @@ Mille Fins contains **no advertising, no audience measurement, and no ad trackin
 
 Scenes, illustrations and voices are produced by artificial intelligence services, called only by our servers:
 
-- **Anthropic (Claude)** writes the scenes and prepares the read-aloud. It receives the chosen book, the course of your story and your decisions, including those you write freely.
-- **Google (Gemini)** draws the illustrations, from a description of the scene, and produces the read-aloud voices, from the scene text.
+- **Anthropic (Claude)** writes the scenes and prepares the read-aloud. It receives the chosen genre, book or world, your starting wish, your alter ego if you play with them, the course of your story and your decisions, including those you write freely. It also checks the texts you write (see below).
+- **Google (Gemini)** draws the illustrations, from the scene, a summary of the story and, if you play with them, the name and appearance of your alter ego, and produces the read-aloud voices, from the scene text.
 
-These services receive neither your email address nor your name. Do not write personal information in your free decisions: they are sent as written.
+These services receive neither your email address nor your name. Do not write personal information, about yourself or others, in your wishes, your free decisions or your alter ego: these texts are sent as written. Your alter ego is a fictional character; give them an invented name.
 
-All decisions, including free decisions, go through the same content framework, applied on our servers: no explicit sexual content, no gratuitous violence.
+### Automatic text check
+
+The texts you write (wishes, details, free decisions, alter ego) are checked automatically before they are used, by Anthropic's service. Any text that links a minor to romance or sexuality is refused, and an alter ego must be an adult. A refused text is neither used in a story nor stored on our servers; our logs only record that a refusal took place. If you believe a text was refused by mistake, email us.
+
+All stories also follow the same content framework: no explicit sexual content, no gratuitous violence.
 
 ## 4. How we use your data
 
@@ -49,12 +54,12 @@ All decisions, including free decisions, go through the same content framework, 
 - To apply usage limits and protect the service against abuse.
 - We **do not sell** your data and do not share it for advertising.
 
-Legal basis: performance of the service you request (Article 6(1)(b) GDPR), and our legitimate interest in protecting the service (Article 6(1)(f)) for app verification and technical logs.
+Legal basis: performance of the service you request (Article 6(1)(b) GDPR), and our legitimate interest in protecting the service (Article 6(1)(f)) for app verification, the text check and technical logs.
 
 ## 5. Third-party services
 
 - **Firebase and Google Cloud (Google LLC)**: authentication, database, illustration storage, servers and app verification. Database and servers in Belgium (europe-west1), illustrations stored in the European Union. See [Google's privacy policy](https://policies.google.com/privacy).
-- **Anthropic, PBC (United States)**: scene writing. See [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy).
+- **Anthropic, PBC (United States)**: scene writing and text check. See [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy).
 - **Google Gemini (Google LLC)**: illustrations and voices. See [Google's privacy policy](https://policies.google.com/privacy).
 - **Google and Apple**: sign-in, if you choose "Continue with Google" or "Continue with Apple".
 
@@ -62,13 +67,13 @@ Anthropic and Google are US companies: data sent to the artificial intelligence 
 
 ## 6. Data retention
 
-- Your stories, illustrations and account data are kept as long as your account exists.
+- Your stories, alter ego, illustrations and account data are kept as long as your account exists.
 - Technical logs are deleted after 30 days.
 - Data kept on the device is erased when you uninstall the app.
 
 ## 7. Deleting your data
 
-In the app: **My account → Delete my data**. Your stories, their illustrations, your usage counters and your account are permanently erased from our servers.
+In the app: **My account → Delete my data**. Your stories, their illustrations, your alter ego, your usage counters and your account are permanently erased from our servers.
 
 If you no longer have the app, email us: see the [Delete your account](./delete-account-en.md) page.
 

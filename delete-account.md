@@ -1,6 +1,6 @@
 # Supprimer votre compte — Mille Fins
 
-*Dernière mise à jour : 12 décembre 2026* · [English version](./delete-account-en.md)
+*Dernière mise à jour : 13 décembre 2026* · [English version](./delete-account-en.md)
 
 Mille Fins est développée par Dayeneris. Vous pouvez supprimer votre compte et toutes vos données à tout moment.
 
@@ -21,6 +21,7 @@ La suppression est immédiate et définitive.
 - Votre compte (adresse e-mail, identifiant, mode de connexion).
 - Toutes vos histoires, leurs scènes et vos décisions.
 - Les illustrations générées.
+- Votre alter ego.
 - Vos compteurs d'utilisation.
 
 ## Ce qui est conservé

@@ -1,6 +1,6 @@
 # Politique de confidentialité — Mille Fins
 
-*Dernière mise à jour : 12 décembre 2026* · [English version](./privacy-policy-en.md)
+*Dernière mise à jour : 13 décembre 2026* · [English version](./privacy-policy-en.md)
 
 ## 1. Qui sommes-nous ?
 
@@ -14,9 +14,10 @@ Mille Fins est une application mobile d'histoires interactives illustrées, dév
 - Un identifiant unique de compte (UID Firebase).
 
 ### 2.2 Vos histoires
-- Les histoires que vous créez : livre choisi, scènes générées, décisions que vous prenez, y compris les décisions que vous écrivez librement.
+- Les histoires que vous créez : genre, livre ou monde choisi, envie ou précision que vous écrivez au départ, scènes générées, décisions que vous prenez, y compris celles que vous écrivez librement.
+- Votre alter ego, si vous en créez un : son nom, son apparence, un talent, un défaut et un objet. Une copie est gardée dans chaque histoire que vous jouez avec lui. Vous pouvez le modifier ou le supprimer dans l'application.
 - Les illustrations générées pour ces histoires.
-- Un compteur d'utilisation par jour, qui sert uniquement à appliquer les limites d'usage.
+- Des compteurs d'utilisation par jour (histoires, scènes, illustrations, lectures, textes contrôlés), qui servent uniquement à appliquer les limites d'usage.
 
 Ces données sont enregistrées sur nos serveurs, rattachées à votre compte. Les règles de sécurité de la base réservent vos histoires à votre seul compte : aucun autre utilisateur ne peut y accéder.
 
@@ -36,12 +37,16 @@ Mille Fins ne contient **ni publicité, ni outil de mesure d'audience, ni suivi 
 
 Les scènes, les illustrations et les voix sont produites par des services d'intelligence artificielle, appelés uniquement par nos serveurs :
 
-- **Anthropic (Claude)** écrit les scènes et prépare la lecture à voix haute. Il reçoit le livre choisi, le déroulé de votre histoire et vos décisions, y compris celles que vous écrivez librement.
-- **Google (Gemini)** dessine les illustrations, à partir d'une description de la scène, et produit les voix de la lecture à voix haute, à partir du texte de la scène.
+- **Anthropic (Claude)** écrit les scènes et prépare la lecture à voix haute. Il reçoit le genre, le livre ou le monde choisi, votre envie de départ, votre alter ego si vous jouez avec lui, le déroulé de votre histoire et vos décisions, y compris celles que vous écrivez librement. Il contrôle aussi les textes que vous écrivez (voir plus bas).
+- **Google (Gemini)** dessine les illustrations, à partir de la scène, d'un résumé de l'histoire et, si vous jouez avec lui, du nom et de l'apparence de votre alter ego, et produit les voix de la lecture à voix haute, à partir du texte de la scène.
 
-Ces services ne reçoivent ni votre adresse e-mail, ni votre nom. N'écrivez pas d'informations personnelles dans vos décisions libres : elles sont transmises telles quelles.
+Ces services ne reçoivent ni votre adresse e-mail, ni votre nom. N'écrivez pas d'informations personnelles, sur vous ou sur d'autres, dans vos envies, vos décisions libres ou votre alter ego : ces textes sont transmis tels quels. Votre alter ego est un personnage de fiction ; donnez-lui un nom inventé.
 
-Toutes les décisions, y compris les décisions libres, passent par le même cadre de contenu, appliqué sur nos serveurs : pas de contenu sexuel explicite, pas de violence gratuite.
+### Contrôle automatique des textes
+
+Les textes que vous écrivez (envies, précisions, décisions libres, alter ego) sont contrôlés automatiquement avant d'être utilisés, par le service d'Anthropic. Tout texte qui associe une personne mineure à une romance ou à de la sexualité est refusé, et un alter ego doit être adulte. Un texte refusé n'est ni utilisé dans une histoire, ni enregistré sur nos serveurs ; nos journaux notent seulement qu'un refus a eu lieu. Si vous pensez qu'un texte a été refusé par erreur, écrivez-nous.
+
+Toutes les histoires suivent aussi le même cadre de contenu : pas de contenu sexuel explicite, pas de violence gratuite.
 
 ## 4. Comment nous utilisons vos données
 
@@ -49,12 +54,12 @@ Toutes les décisions, y compris les décisions libres, passent par le même cad
 - Appliquer les limites d'usage et protéger le service contre les abus.
 - Nous **ne vendons pas** vos données et ne les partageons pas à des fins publicitaires.
 
-Base légale : l'exécution du service que vous demandez (article 6.1.b du RGPD), et notre intérêt légitime à protéger le service (article 6.1.f) pour la vérification de l'application et les journaux techniques.
+Base légale : l'exécution du service que vous demandez (article 6.1.b du RGPD), et notre intérêt légitime à protéger le service (article 6.1.f) pour la vérification de l'application, le contrôle des textes et les journaux techniques.
 
 ## 5. Services tiers
 
 - **Firebase et Google Cloud (Google LLC)** : authentification, base de données, stockage des illustrations, serveurs et vérification de l'application. Base de données et serveurs en Belgique (europe-west1), illustrations stockées dans l'Union européenne. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
-- **Anthropic, PBC (États-Unis)** : écriture des scènes. Voir la [politique de confidentialité d'Anthropic](https://www.anthropic.com/legal/privacy).
+- **Anthropic, PBC (États-Unis)** : écriture des scènes et contrôle des textes. Voir la [politique de confidentialité d'Anthropic](https://www.anthropic.com/legal/privacy).
 - **Google Gemini (Google LLC)** : illustrations et voix. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
 - **Google et Apple** : connexion, si vous choisissez « Continuer avec Google » ou « Continuer avec Apple ».
 
@@ -62,13 +67,13 @@ Anthropic et Google sont des sociétés américaines : les données transmises a
 
 ## 6. Conservation des données
 
-- Vos histoires, illustrations et données de compte sont conservées tant que votre compte existe.
+- Vos histoires, votre alter ego, vos illustrations et vos données de compte sont conservées tant que votre compte existe.
 - Les journaux techniques sont effacés au bout de 30 jours.
 - Les données gardées sur l'appareil sont effacées à la désinstallation.
 
 ## 7. Supprimer vos données
 
-Dans l'application : **Mon compte → Supprimer mes données**. Vos histoires, leurs illustrations, vos compteurs d'utilisation et votre compte sont effacés définitivement de nos serveurs.
+Dans l'application : **Mon compte → Supprimer mes données**. Vos histoires, leurs illustrations, votre alter ego, vos compteurs d'utilisation et votre compte sont effacés définitivement de nos serveurs.
 
 Si vous n'avez plus l'application, écrivez-nous : voir la page [Supprimer votre compte](./delete-account.md).
 

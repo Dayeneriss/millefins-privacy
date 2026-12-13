@@ -1,6 +1,6 @@
 # Delete your account — Mille Fins
 
-*Last updated: December 12, 2026* · [Version française](./delete-account.md)
+*Last updated: December 13, 2026* · [Version française](./delete-account.md)
 
 Mille Fins is developed by Dayeneris. You can delete your account and all your data at any time.
 
@@ -21,6 +21,7 @@ Email **dayeneriss.apps@gmail.com**, subject "Account deletion", from the email 
 - Your account (email address, identifier, sign-in method).
 - All your stories, their scenes and your decisions.
 - The generated illustrations.
+- Your alter ego.
 - Your usage counters.
 
 ## What is kept
