@@ -19,15 +19,24 @@ Mille Fins est une application mobile d'histoires interactives illustrées, dév
 - Les illustrations générées pour ces histoires.
 - Des compteurs d'utilisation par jour (histoires, scènes, illustrations, lectures, textes contrôlés), qui servent uniquement à appliquer les limites d'usage.
 
-Ces données sont enregistrées sur nos serveurs, rattachées à votre compte. Les règles de sécurité de la base réservent vos histoires à votre seul compte : aucun autre utilisateur ne peut y accéder.
+Ces données sont enregistrées sur nos serveurs, rattachées à votre compte. Les règles de sécurité de la base réservent vos histoires à votre seul compte : aucun autre utilisateur ne peut y accéder. Seule exception : la phrase de fin du Carrefour, ci-dessous.
 
-### 2.3 Données gardées sur votre appareil
+### 2.3 Fins partagées du Carrefour
+
+Les histoires du Carrefour commencent toutes par la même scène. Quand vous en terminez une, le narrateur résume votre fin en une phrase, que d'autres lecteurs pourront lire après avoir terminé la leur.
+
+- Cette phrase est affichée **sans aucun nom ni identifiant** : ni le vôtre, ni celui de votre alter ego. Vos scènes, vos décisions et vos illustrations ne sont jamais partagées.
+- Elle est contrôlée automatiquement avant d'être partagée.
+- Sur nos serveurs, elle reste liée à votre compte, pour pouvoir être effacée avec lui. Les autres lecteurs n'ont pas accès à ce lien.
+- Les phrases écrites par notre équipe sont signées « Mille Fins ».
+
+### 2.4 Données gardées sur votre appareil
 - Vos réglages : thème, langue, voix de lecture.
 - Une copie en cache des illustrations, pour ne pas les retélécharger.
 
 Elles sont effacées quand vous désinstallez l'application.
 
-### 2.4 Données techniques
+### 2.5 Données techniques
 - **Vérification de l'application (Firebase App Check)** : à chaque appel à nos serveurs, Google Play Integrity (Android) ou Apple App Attest (iPhone) atteste que la demande vient bien de l'application authentique. Cela sert à bloquer les abus ; aucune donnée d'usage n'est transmise à cette occasion.
 - **Journaux techniques** : nos serveurs enregistrent l'identifiant de compte et l'heure des appels, pour diagnostiquer les erreurs. Ils sont effacés automatiquement au bout de 30 jours.
 
@@ -51,6 +60,7 @@ Toutes les histoires suivent aussi le même cadre de contenu : pas de contenu se
 ## 4. Comment nous utilisons vos données
 
 - Faire fonctionner l'application : créer et poursuivre vos histoires, les retrouver sur vos appareils.
+- Montrer aux lecteurs du Carrefour les fins d'autres lecteurs, sans nom.
 - Appliquer les limites d'usage et protéger le service contre les abus.
 - Nous **ne vendons pas** vos données et ne les partageons pas à des fins publicitaires.
 
@@ -73,7 +83,7 @@ Anthropic et Google sont des sociétés américaines : les données transmises a
 
 ## 7. Supprimer vos données
 
-Dans l'application : **Mon compte → Supprimer mes données**. Vos histoires, leurs illustrations, votre alter ego, vos compteurs d'utilisation et votre compte sont effacés définitivement de nos serveurs.
+Dans l'application : **Mon compte → Supprimer mes données**. Vos histoires, leurs illustrations, votre alter ego, vos fins partagées du Carrefour, vos compteurs d'utilisation et votre compte sont effacés définitivement de nos serveurs.
 
 Si vous n'avez plus l'application, écrivez-nous : voir la page [Supprimer votre compte](./delete-account.md).
 

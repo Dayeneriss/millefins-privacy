@@ -19,15 +19,24 @@ Mille Fins is a mobile app of illustrated interactive stories, developed by Daye
 - The illustrations generated for these stories.
 - Daily usage counters (stories, scenes, illustrations, read-alouds, checked texts), used only to apply usage limits.
 
-This data is stored on our servers, linked to your account. The database security rules restrict your stories to your own account: no other user can access them.
+This data is stored on our servers, linked to your account. The database security rules restrict your stories to your own account: no other user can access them. The only exception is the Crossroads ending sentence, below.
 
-### 2.3 Data kept on your device
+### 2.3 Shared endings in The Crossroads
+
+The stories in The Crossroads all begin with the same scene. When you finish one, the narrator sums up your ending in one sentence, which other readers may read after finishing theirs.
+
+- This sentence is shown **without any name or identifier**: neither yours, nor your alter ego's. Your scenes, decisions and illustrations are never shared.
+- It is checked automatically before being shared.
+- On our servers, it stays linked to your account, so that it can be erased with it. Other readers have no access to this link.
+- Sentences written by our team are signed "Mille Fins".
+
+### 2.4 Data kept on your device
 - Your settings: theme, language, reading voice.
 - A cached copy of illustrations, so they are not downloaded again.
 
 This data is erased when you uninstall the app.
 
-### 2.4 Technical data
+### 2.5 Technical data
 - **App verification (Firebase App Check)**: on each call to our servers, Google Play Integrity (Android) or Apple App Attest (iPhone) confirms that the request comes from the genuine app. This is used to block abuse; no usage data is sent in the process.
 - **Technical logs**: our servers record the account identifier and the time of each call, to diagnose errors. They are deleted automatically after 30 days.
 
@@ -51,6 +60,7 @@ All stories also follow the same content framework: no explicit sexual content, 
 ## 4. How we use your data
 
 - To run the app: create and continue your stories, and find them on your devices.
+- To show readers of The Crossroads the endings of other readers, without names.
 - To apply usage limits and protect the service against abuse.
 - We **do not sell** your data and do not share it for advertising.
 
@@ -73,7 +83,7 @@ Anthropic and Google are US companies: data sent to the artificial intelligence 
 
 ## 7. Deleting your data
 
-In the app: **My account → Delete my data**. Your stories, their illustrations, your alter ego, your usage counters and your account are permanently erased from our servers.
+In the app: **My account → Delete my data**. Your stories, their illustrations, your alter ego, your shared Crossroads endings, your usage counters and your account are permanently erased from our servers.
 
 If you no longer have the app, email us: see the [Delete your account](./delete-account-en.md) page.
 

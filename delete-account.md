@@ -22,6 +22,7 @@ La suppression est immédiate et définitive.
 - Toutes vos histoires, leurs scènes et vos décisions.
 - Les illustrations générées.
 - Votre alter ego.
+- Vos fins partagées dans Le Carrefour.
 - Vos compteurs d'utilisation.
 
 ## Ce qui est conservé

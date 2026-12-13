@@ -22,6 +22,7 @@ Email **dayeneriss.apps@gmail.com**, subject "Account deletion", from the email 
 - All your stories, their scenes and your decisions.
 - The generated illustrations.
 - Your alter ego.
+- Your shared endings in The Crossroads.
 - Your usage counters.
 
 ## What is kept
