@@ -85,9 +85,9 @@ To exercise these rights: dayeneriss.apps@gmail.com. We reply within one month.
 
 You may also lodge a complaint with the French data protection authority, the CNIL ([cnil.fr](https://www.cnil.fr)).
 
-## 9. Children
+## 9. Minors
 
-Mille Fins is intended for readers aged 13 and over. We do not knowingly collect data from children under 13.
+Mille Fins is for adults only, aged 18 and over: some stories deal with mature themes. We do not knowingly collect data from minors. If you believe a minor is using the app, email us: we will delete their account and data.
 
 ## 10. Changes
 

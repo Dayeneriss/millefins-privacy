@@ -85,9 +85,9 @@ Pour exercer ces droits : dayeneriss.apps@gmail.com. Réponse sous un mois.
 
 Vous pouvez aussi adresser une réclamation à la CNIL ([cnil.fr](https://www.cnil.fr)).
 
-## 9. Enfants
+## 9. Mineurs
 
-Mille Fins s'adresse aux lecteurs de 13 ans et plus. Nous ne collectons pas sciemment de données concernant des enfants de moins de 13 ans.
+Mille Fins est réservée aux adultes, à partir de 18 ans : certaines histoires abordent des thèmes adultes. Nous ne collectons pas sciemment de données concernant des mineurs. Si vous pensez qu'un mineur utilise l'application, écrivez-nous : nous supprimerons son compte et ses données.
 
 ## 10. Modifications
 
